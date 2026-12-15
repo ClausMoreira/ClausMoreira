@@ -2,14 +2,16 @@
 
 <p align="center">
 <a href="#projeto-em-destaque"><img src="assets/botoes/projeto.svg" width="115" height="44" alt="Projeto em destaque" /></a>
-<a href="#tecnologias"><img src="assets/botoes/tecnologias.svg" width="149" height="44" alt="Tecnologias" /></a>
+<a href="#tecnologia-e-ferramentas"><img src="assets/botoes/tecnologias.svg" width="149" height="44" alt="Tecnologia e Ferramentas" /></a>
 <a href="#fora-da-tela"><img src="assets/botoes/fora-da-tela.svg" width="151" height="44" alt="Fora da tela" /></a>
 <a href="#contato"><img src="assets/botoes/contato.svg" width="120" height="44" alt="Contato" /></a>
 </p>
 
-Estudo Ciência da Computação na FIAP, em São Paulo, e gosto de aplicar IA em tarefas repetitivas que tomam o tempo.
+**Estudante de Ciência da Computação na FIAP · Desenvolvedor em formação**
 
-Minha primeira automação com IA nasceu fora da faculdade, numa gráfica onde trabalhei. Todo dia eu coletava à mão os dados do sistema, e isso levava tempo demais. Com ajuda de IA, escrevi um script que já entregava esses dados tratados e organizados em planilha, o que economizou bastante o meu tempo.
+Crio aplicações web, ferramentas de análise e automações criativas com IA.
+
+Defino o conceito, a direção e as prioridades dos projetos, usando IA como apoio à implementação e à revisão, tendo como foco transformar ideias em experiências funcionais.
 
 ## Projeto em destaque
 
@@ -36,36 +38,45 @@ Quem vende em marketplace recebe milhares de avaliações em texto livre, e a no
 
 </details>
 
-## Tecnologias
+## Tecnologia e Ferramentas
 
-**No Radar**
+**Linguagens**
 
 <p>
 <img src="assets/tecnologias/python.svg" width="156" height="60" alt="Python" />
-<img src="assets/tecnologias/pandas.svg" width="156" height="60" alt="pandas" />
-<img src="assets/tecnologias/gemini.svg" width="156" height="60" alt="Gemini" />
-<img src="assets/tecnologias/streamlit.svg" width="156" height="60" alt="Streamlit" />
-<img src="assets/tecnologias/n8n.svg" width="156" height="60" alt="n8n" />
-<img src="assets/tecnologias/planilhas.svg" width="156" height="60" alt="Google Planilhas" />
-<img src="assets/tecnologias/v0.svg" width="156" height="60" alt="v0" />
-<img src="assets/tecnologias/vercel.svg" width="156" height="60" alt="Vercel" />
-<img src="assets/tecnologias/claude.svg" width="156" height="60" alt="Claude" />
+<img src="assets/tecnologias/java.svg" width="156" height="60" alt="Java" />
 </p>
 
-**Na faculdade e no dia a dia**
+**Dados e análise**
 
 <p>
-<img src="assets/tecnologias/java.svg" width="156" height="60" alt="Java" />
-<img src="assets/tecnologias/python.svg" width="156" height="60" alt="Python" />
 <img src="assets/tecnologias/pandas.svg" width="156" height="60" alt="pandas" />
-<img src="assets/tecnologias/git.svg" width="156" height="60" alt="Git" />
-<img src="assets/tecnologias/github.svg" width="156" height="60" alt="GitHub" />
-<img src="assets/tecnologias/vscode.svg" width="156" height="60" alt="VS Code" />
+<img src="assets/tecnologias/streamlit.svg" width="156" height="60" alt="Streamlit" />
+<img src="assets/tecnologias/planilhas.svg" width="156" height="60" alt="Google Planilhas" />
+</p>
+
+**IA e automação**
+
+<p>
 <img src="assets/tecnologias/claude.svg" width="156" height="60" alt="Claude" />
 <img src="assets/tecnologias/gemini.svg" width="156" height="60" alt="Gemini" />
 <img src="assets/tecnologias/n8n.svg" width="156" height="60" alt="n8n" />
-<img src="assets/tecnologias/streamlit.svg" width="156" height="60" alt="Streamlit" />
-<img src="assets/tecnologias/planilhas.svg" width="156" height="60" alt="Google Planilhas" />
+</p>
+
+**Web e publicação**
+
+<p>
+<img src="assets/tecnologias/v0.svg" width="156" height="60" alt="v0" />
+<img src="assets/tecnologias/vercel.svg" width="156" height="60" alt="Vercel" />
+</p>
+
+**Desenvolvimento e testes**
+
+<p>
+<img src="assets/tecnologias/vscode.svg" width="156" height="60" alt="VS Code" />
+<img src="assets/tecnologias/git.svg" width="156" height="60" alt="Git" />
+<img src="assets/tecnologias/github.svg" width="156" height="60" alt="GitHub" />
+<img src="assets/tecnologias/pytest.svg" width="156" height="60" alt="pytest" />
 </p>
 
 ## Fora da tela
