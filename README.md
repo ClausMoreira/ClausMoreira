@@ -1,25 +1,86 @@
-### Oi, eu sou o Claus
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/banner-celular.svg" /><img src="assets/banner.svg" width="960" alt="Oi, eu sou o Claus! Noite na floresta em pixel art, com aurora, lua e o robozinho Broto digitando num notebook ao lado de uma chama dourada." /></picture></p>
 
-Estudo Ciência da Computação na FIAP, em São Paulo, e gosto de usar IA em problemas de verdade, aqueles que fazem diferença no dia a dia de quem trabalha. Antes de considerar uma solução pronta, faço questão de medir se ela realmente funciona.
+<p align="center">
+<a href="#projeto-em-destaque"><img src="assets/botoes/projeto.svg" width="115" height="44" alt="Projeto em destaque" /></a>
+<a href="#tecnologias"><img src="assets/botoes/tecnologias.svg" width="149" height="44" alt="Tecnologias" /></a>
+<a href="#fora-da-tela"><img src="assets/botoes/fora-da-tela.svg" width="151" height="44" alt="Fora da tela" /></a>
+<a href="#contato"><img src="assets/botoes/contato.svg" width="120" height="44" alt="Contato" /></a>
+</p>
 
-Minha primeira automação com IA surgiu fora da faculdade, numa gráfica onde trabalhei. A coleta de dados do sistema era manual e se repetia todos os dias. Com ajuda de IA, escrevi um script que já entregava os dados tratados e organizados em planilha, o que economizou um tempo significativo no processo.
+Estudo Ciência da Computação na FIAP, em São Paulo, e gosto de aplicar IA em tarefas repetitivas que tomam o tempo.
 
-### Em destaque: [Radar de Avaliações](https://github.com/ClausMoreira/radar-de-avaliacoes)
+Minha primeira automação com IA nasceu fora da faculdade, numa gráfica onde trabalhei. Todo dia eu coletava à mão os dados do sistema, e isso levava tempo demais. Com ajuda de IA, escrevi um script que já entregava esses dados tratados e organizados em planilha, o que economizou bastante o meu tempo.
 
-Quem vende em marketplace recebe milhares de avaliações em texto livre, e a nota em estrelas não conta o que precisa ser resolvido. O Radar lê essas avaliações, descobre o motivo de cada reclamação e aponta por onde começar.
+## Projeto em destaque
 
-- **Painel** com as três prioridades da loja: [abrir o app](https://radar-de-avaliacoes.streamlit.app)
-- **Agente** que responde perguntas em português consultando os dados. Os números vêm das ferramentas, nunca do modelo, e uma conferência automática checa cada um deles
-- **Automação no n8n**: cada avaliação nova é classificada e registrada; se for crítica, vira um alerta com rascunho de resposta que só sai com aprovação humana
-- **API** com tela de teste: [experimentar](https://radar-de-avaliacoes.vercel.app)
-- **Acerto medido** contra avaliações que rotulei à mão: 88,3% em validação às cegas e 76,7% só nas reclamações (o número mais honesto, porque elogio é fácil de acertar)
+<p align="center"><a href="https://github.com/ClausMoreira/radar-de-avaliacoes"><picture><source media="(max-width: 600px)" srcset="assets/projetos/radar-celular.svg" /><img src="assets/projetos/radar.svg" width="960" alt="Radar de Avaliações: o que a loja deve resolver primeiro?" /></picture></a></p>
 
-Os tropeços e as correções de rota estão no [APRENDIZADOS.md](https://github.com/ClausMoreira/radar-de-avaliacoes/blob/main/APRENDIZADOS.md).
+Quem vende em marketplace recebe milhares de avaliações em texto livre, e a nota em estrelas não diz qual problema está impactando e o que deve ser priorizado. O Radar lê essas avaliações, identifica o motivo de cada reclamação e mostra por onde começar.
 
-**Stack:** Python · API do Gemini · Streamlit · n8n · Google Planilhas · v0 · Vercel
+- **Painel** com as três prioridades da loja.
+- **Agente** que responde perguntas em português consultando os dados. O modelo não inventa números: cada um vem de uma consulta às ferramentas e passa por uma conferência automática.
+- **Automação no n8n:** cada avaliação nova é classificada e registrada. Se for crítica, vira um alerta com rascunho de resposta, que só é enviado depois de aprovação humana.
+- **API** com [tela de teste](https://radar-de-avaliacoes.vercel.app).
+- **Acerto medido** contra avaliações que rotulei à mão: 88,3% em validação às cegas e 76,7% só nas reclamações (o número mais honesto, porque elogio é fácil de acertar).
 
-### Fora da tela
+<p>
+<a href="https://radar-de-avaliacoes.streamlit.app"><img src="assets/botoes/abrir-app.svg" width="145" height="44" alt="Abrir o app do Radar" /></a>
+<a href="https://github.com/ClausMoreira/radar-de-avaliacoes"><img src="assets/botoes/ver-codigo.svg" width="155" height="44" alt="Ver o código do Radar" /></a>
+<a href="https://github.com/ClausMoreira/radar-de-avaliacoes/blob/main/APRENDIZADOS.md"><img src="assets/botoes/aprendizados.svg" width="164" height="44" alt="Tropeços e correções de rota do Radar" /></a>
+</p>
 
-Nas horas vagas imprimo peças em 3D e monto projetos de robótica com ESP32.
+<details>
+<summary>Ver o painel por dentro</summary>
 
-[LinkedIn](https://www.linkedin.com/in/claus-henrique-ferreira-moreira-092b34429/)
+![Primeira tela do Radar, com as três reclamações mais citadas pelos clientes: não recebido, defeito ou qualidade e entrega incompleta](assets/projetos/radar-painel.png)
+
+</details>
+
+## Tecnologias
+
+**No Radar**
+
+<p>
+<img src="assets/tecnologias/python.svg" width="156" height="60" alt="Python" />
+<img src="assets/tecnologias/pandas.svg" width="156" height="60" alt="pandas" />
+<img src="assets/tecnologias/gemini.svg" width="156" height="60" alt="Gemini" />
+<img src="assets/tecnologias/streamlit.svg" width="156" height="60" alt="Streamlit" />
+<img src="assets/tecnologias/n8n.svg" width="156" height="60" alt="n8n" />
+<img src="assets/tecnologias/planilhas.svg" width="156" height="60" alt="Google Planilhas" />
+<img src="assets/tecnologias/v0.svg" width="156" height="60" alt="v0" />
+<img src="assets/tecnologias/vercel.svg" width="156" height="60" alt="Vercel" />
+<img src="assets/tecnologias/claude.svg" width="156" height="60" alt="Claude" />
+</p>
+
+**Na faculdade e no dia a dia**
+
+<p>
+<img src="assets/tecnologias/java.svg" width="156" height="60" alt="Java" />
+<img src="assets/tecnologias/react-native.svg" width="156" height="60" alt="React Native" />
+<img src="assets/tecnologias/git.svg" width="156" height="60" alt="Git" />
+<img src="assets/tecnologias/github.svg" width="156" height="60" alt="GitHub" />
+<img src="assets/tecnologias/vscode.svg" width="156" height="60" alt="VS Code" />
+</p>
+
+## Fora da tela
+
+```text
+claus@nuitnoir:~$ ls fora-da-tela/
+impressao-3d/   hardware-embarcado/
+jogos/          series/
+moda/           natureza/
+esportes/       geopolitica/
+```
+
+Nas horas vagas imprimo peças 3D e desenvolvo projetos com hardware embarcado :)
+
+## Contato
+
+<p>
+<a href="https://www.linkedin.com/in/claus-moreira-092b34429/"><img src="assets/botoes/linkedin.svg" width="125" height="44" alt="LinkedIn de Claus Moreira" /></a>
+<a href="https://github.com/ClausMoreira?tab=repositories"><img src="assets/botoes/github.svg" width="113" height="44" alt="Repositórios no GitHub" /></a>
+</p>
+
+<p align="center"><img src="assets/rodape.svg" width="960" alt="Valeu pela visita! A fogueira fica acesa para quem quiser voltar." /></p>
+
+<sub>Banner, mascote e botões foram desenhados para este perfil com ajuda de IA. Os ícones das tecnologias vêm do [Devicon](https://github.com/devicons/devicon) e do [Simple Icons](https://github.com/simple-icons/simple-icons).</sub>
