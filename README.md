@@ -56,10 +56,16 @@ Quem vende em marketplace recebe milhares de avaliações em texto livre, e a no
 
 <p>
 <img src="assets/tecnologias/java.svg" width="156" height="60" alt="Java" />
-<img src="assets/tecnologias/react-native.svg" width="156" height="60" alt="React Native" />
+<img src="assets/tecnologias/python.svg" width="156" height="60" alt="Python" />
+<img src="assets/tecnologias/pandas.svg" width="156" height="60" alt="pandas" />
 <img src="assets/tecnologias/git.svg" width="156" height="60" alt="Git" />
 <img src="assets/tecnologias/github.svg" width="156" height="60" alt="GitHub" />
 <img src="assets/tecnologias/vscode.svg" width="156" height="60" alt="VS Code" />
+<img src="assets/tecnologias/claude.svg" width="156" height="60" alt="Claude" />
+<img src="assets/tecnologias/gemini.svg" width="156" height="60" alt="Gemini" />
+<img src="assets/tecnologias/n8n.svg" width="156" height="60" alt="n8n" />
+<img src="assets/tecnologias/streamlit.svg" width="156" height="60" alt="Streamlit" />
+<img src="assets/tecnologias/planilhas.svg" width="156" height="60" alt="Google Planilhas" />
 </p>
 
 ## Fora da tela
@@ -68,7 +74,7 @@ Quem vende em marketplace recebe milhares de avaliações em texto livre, e a no
 claus@nuitnoir:~$ ls fora-da-tela/
 impressao-3d/   hardware-embarcado/
 jogos/          series/
-moda/           natureza/
+livros/         natureza/
 esportes/       geopolitica/
 ```
 
