@@ -40,14 +40,17 @@ Quem vende em marketplace recebe milhares de avaliações em texto livre, e a no
 
 ## Tecnologia e Ferramentas
 
-**Linguagens**
+### Desenvolvimento
 
 <p>
 <img src="assets/tecnologias/python.svg" width="156" height="60" alt="Python" />
 <img src="assets/tecnologias/java.svg" width="156" height="60" alt="Java" />
+<img src="assets/tecnologias/pytest.svg" width="156" height="60" alt="pytest" />
 </p>
 
-**Dados e análise**
+Python é a minha linguagem principal, que uso em scripts, análises e aplicações. Escrevo testes com pytest para garantir que tudo continua funcionando, e o Java vem das disciplinas da faculdade.
+
+### Dados e análise
 
 <p>
 <img src="assets/tecnologias/pandas.svg" width="156" height="60" alt="pandas" />
@@ -55,7 +58,9 @@ Quem vende em marketplace recebe milhares de avaliações em texto livre, e a no
 <img src="assets/tecnologias/planilhas.svg" width="156" height="60" alt="Google Planilhas" />
 </p>
 
-**IA e automação**
+Uso o pandas para limpar, cruzar e analisar dados, e o Streamlit para transformar essas análises em painéis interativos. As planilhas entram quando o resultado precisa chegar a quem não programa.
+
+### IA e automação
 
 <p>
 <img src="assets/tecnologias/claude.svg" width="156" height="60" alt="Claude" />
@@ -63,21 +68,26 @@ Quem vende em marketplace recebe milhares de avaliações em texto livre, e a no
 <img src="assets/tecnologias/n8n.svg" width="156" height="60" alt="n8n" />
 </p>
 
-**Web e publicação**
+Uso Claude e Gemini como apoio na prototipação, na implementação e na revisão, e também integro esses modelos às minhas aplicações. Com o n8n, automatizo tarefas repetitivas e conecto serviços, mantendo uma etapa de aprovação humana quando a decisão é sensível.
+
+### Web e publicação
 
 <p>
 <img src="assets/tecnologias/v0.svg" width="156" height="60" alt="v0" />
 <img src="assets/tecnologias/vercel.svg" width="156" height="60" alt="Vercel" />
 </p>
 
-**Desenvolvimento e testes**
+Uso o v0 para tirar ideias de interface do papel rapidamente e a Vercel para colocar projetos web no ar.
+
+### Ferramentas
 
 <p>
 <img src="assets/tecnologias/vscode.svg" width="156" height="60" alt="VS Code" />
 <img src="assets/tecnologias/git.svg" width="156" height="60" alt="Git" />
 <img src="assets/tecnologias/github.svg" width="156" height="60" alt="GitHub" />
-<img src="assets/tecnologias/pytest.svg" width="156" height="60" alt="pytest" />
 </p>
+
+Programo no VS Code e versiono tudo com Git e GitHub, onde ficam o código e a documentação dos meus projetos.
 
 ## Fora da tela
 
