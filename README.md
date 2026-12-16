@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/banner-celular.svg" /><img src="assets/banner.svg" width="960" alt="Oi, eu sou o Claus! Noite na floresta em pixel art, com aurora, lua e o robozinho Broto digitando num notebook ao lado de uma chama dourada." /></picture></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/banner-celular.svg" /><img src="assets/banner.svg" width="960" alt="Oi, eu sou o Claus! Espaço em pixel art, com uma nebulosa suave, lua, planetas e o Broto flutuando num capacete de astronauta ao lado do notebook." /></picture></p>
 
 <p align="center">
 <a href="#projeto-em-destaque"><img src="assets/botoes/projeto.svg" width="115" height="44" alt="Projeto em destaque" /></a>
@@ -54,6 +54,7 @@ Python é a minha linguagem principal, que uso em scripts, análises e aplicaç�
 
 <p>
 <img src="assets/tecnologias/pandas.svg" width="156" height="60" alt="pandas" />
+<img src="assets/tecnologias/sql.svg" width="156" height="60" alt="SQL" />
 <img src="assets/tecnologias/streamlit.svg" width="156" height="60" alt="Streamlit" />
 <img src="assets/tecnologias/planilhas.svg" width="156" height="60" alt="Google Planilhas" />
 </p>
@@ -64,6 +65,7 @@ Uso o pandas para limpar, cruzar e analisar dados, e o Streamlit para transforma
 
 <p>
 <img src="assets/tecnologias/claude.svg" width="156" height="60" alt="Claude" />
+<img src="assets/tecnologias/chatgpt.svg" width="156" height="60" alt="ChatGPT" />
 <img src="assets/tecnologias/gemini.svg" width="156" height="60" alt="Gemini" />
 <img src="assets/tecnologias/n8n.svg" width="156" height="60" alt="n8n" />
 </p>
@@ -92,7 +94,7 @@ Programo no VS Code e versiono tudo com Git e GitHub, onde ficam o código e a d
 ## Fora da tela
 
 ```text
-claus@nuitnoir:~$ ls fora-da-tela/
+claus@infinity:~$ ls fora-da-tela/
 impressao-3d/   hardware-embarcado/
 jogos/          series/
 livros/         natureza/
@@ -108,6 +110,6 @@ Nas horas vagas imprimo peças 3D e desenvolvo projetos com hardware embarcado :
 <a href="https://github.com/ClausMoreira?tab=repositories"><img src="assets/botoes/github.svg" width="113" height="44" alt="Repositórios no GitHub" /></a>
 </p>
 
-<p align="center"><img src="assets/rodape.svg" width="960" alt="Valeu pela visita! A fogueira fica acesa para quem quiser voltar." /></p>
+<p align="center"><picture><source media="(max-width: 600px)" srcset="assets/rodape-celular.svg" /><img src="assets/rodape.svg" width="960" alt="Valeu pela visita! A fogueira fica acesa para quem quiser voltar." /></picture></p>
 
-<sub>Banner, mascote e botões foram desenhados para este perfil com ajuda de IA. Os ícones das tecnologias vêm do [Devicon](https://github.com/devicons/devicon) e do [Simple Icons](https://github.com/simple-icons/simple-icons).</sub>
+<sub>Banner, mascote e botões foram desenhados para este perfil com ajuda de IA. Os ícones das tecnologias vêm do [Devicon](https://github.com/devicons/devicon) e do [Simple Icons](https://github.com/simple-icons/simple-icons), exceto os de SQL e ChatGPT, desenhados para este perfil.</sub>
