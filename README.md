@@ -23,7 +23,7 @@ Também dá para perguntar em português a um agente que consulta os dados. Todo
 
 Quando chega uma avaliação nova, uma automação no n8n classifica e registra. Se for crítica, ela gera um alerta com um rascunho de resposta, que só é enviado depois que uma pessoa aprova.
 
-Para medir o acerto, rotulei avaliações à mão e comparei: 88,3% em validação às cegas e 76,7% só nas reclamações. O segundo número é o mais honesto, porque elogio é fácil de acertar.
+Para medir o acerto, rotulei avaliações e comparei: 88,3% em validação às cegas e 76,7% só nas reclamações. O segundo número é o mais honesto, até porque elogio é fácil de acertar.
 
 O projeto também tem uma API, com uma [tela de teste](https://radar-de-avaliacoes.vercel.app).
 
@@ -44,13 +44,13 @@ O projeto também tem uma API, com uma [tela de teste](https://radar-de-avaliaco
 
 As regras sobre BPC, passe livre, isenção de impostos e cotas estão espalhadas em várias normas federais, e elas mudam. O IncluiLei vai explicar em linguagem simples os direitos da pessoa com deficiência e da pessoa com autismo, citando a lei, o artigo e a data da última conferência.
 
-O projeto está em desenvolvimento: a base de normas já existe, mas o assistente ainda não responde perguntas.
+**O projeto está em desenvolvimento:** a base de normas já existe, mas o assistente ainda não responde perguntas.
 
-Reuni 31 normas federais de fontes oficiais. O programa registra de onde veio cada texto e avisa quando algum muda. Ele também separa tudo por artigo, tira o que foi revogado e sinaliza as decisões do STF. A revisão humana desses textos ainda está em andamento.
+Reuni 31 normas federais de fontes oficiais. O programa registra de onde veio cada texto e avisa quando algum muda. Ele também separa tudo por artigo, tira o que foi revogado e sinaliza as decisões do STF. A revisão e aprovação desses textos ainda está em andamento.
 
-Para as dúvidas mais comuns, montei 12 fichas, todas já revisadas por uma pessoa. Cada regra vem com o trecho literal da lei.
+Para as dúvidas mais comuns, montei 12 fichas. Cada regra vem com o trecho literal da lei.
 
-Quem pergunta sobre direitos pode acabar contando algo da própria saúde. Por isso, as respostas vão ser geradas por um modelo local, sem passar por um serviço externo. No meu notebook, ativar a placa de vídeo integrada baixou o tempo estimado por resposta de 158 para 43 segundos.
+Quem pergunta sobre direitos pode acabar contando algo da própria saúde. Por isso, as respostas vão ser geradas por um modelo local, sem passar por um serviço externo.
 
 Faltam a busca, as respostas com citação, a avaliação com perguntas de teste e uma página web acessível.
 
@@ -137,4 +137,4 @@ Nas horas vagas imprimo peças 3D e desenvolvo projetos com hardware embarcado :
 
 <p align="center"><picture><source media="(max-width: 600px)" srcset="assets/rodape-celular.svg" /><img src="assets/rodape.svg" width="960" alt="Valeu pela visita! A fogueira fica acesa para quem quiser voltar." /></picture></p>
 
-<sub>Banner, mascote e botões foram desenhados para este perfil com ajuda de IA. Os ícones das tecnologias vêm do [Devicon](https://github.com/devicons/devicon) e do [Simple Icons](https://github.com/simple-icons/simple-icons), exceto os de SQL e ChatGPT, desenhados para este perfil.</sub>
+<sub>Banner, mascote e botões foram desenhados com ajuda de IA. Os ícones das tecnologias vêm do [Devicon](https://github.com/devicons/devicon) e do [Simple Icons](https://github.com/simple-icons/simple-icons), exceto os de SQL e ChatGPT, que foram desenhados a parte.</sub>
