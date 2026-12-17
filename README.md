@@ -25,7 +25,7 @@ Quando chega uma avaliação nova, uma automação no n8n classifica e registra.
 
 Para medir o acerto, rotulei avaliações à mão e comparei: 88,3% em validação às cegas e 76,7% só nas reclamações. O segundo número é o mais honesto, porque elogio é fácil de acertar.
 
-O projeto também tem uma API, com uma tela de teste.
+O projeto também tem uma API, com uma [tela de teste](https://radar-de-avaliacoes.vercel.app).
 
 <p>
 <a href="https://radar-de-avaliacoes.streamlit.app"><img src="assets/botoes/abrir-app.svg" width="145" height="44" alt="Abrir o app do Radar" /></a>
