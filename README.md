@@ -7,7 +7,7 @@
 <a href="#contato"><img src="assets/botoes/contato.svg" width="120" height="44" alt="Contato" /></a>
 </p>
 
-**Estudante de Ciência da Computação na FIAP · Desenvolvedor em formação**
+**Estudante de Ciências da Computação na FIAP · Desenvolvedor em formação**
 
 Crio aplicações web, ferramentas de análise e automações criativas com IA.
 
@@ -17,13 +17,15 @@ Defino o conceito, a direção e as prioridades dos projetos, usando IA como apo
 
 <p align="center"><a href="https://github.com/ClausMoreira/radar-de-avaliacoes"><picture><source media="(max-width: 600px)" srcset="assets/projetos/radar-celular.svg" /><img src="assets/projetos/radar.svg" width="960" alt="Radar de Avaliações: o que a loja deve resolver primeiro?" /></picture></a></p>
 
-Quem vende em marketplace recebe milhares de avaliações em texto livre, e a nota em estrelas não diz qual problema está impactando e o que deve ser priorizado. O Radar lê essas avaliações, identifica o motivo de cada reclamação e mostra por onde começar.
+Quem vende em marketplace recebe milhares de avaliações em texto livre, e a nota em estrelas não diz qual é o problema nem o que resolver primeiro. O Radar lê o que os clientes escreveram, identifica o motivo de cada reclamação e coloca num painel as três prioridades da loja.
 
-- **Painel** com as três prioridades da loja.
-- **Agente** que responde perguntas em português consultando os dados. O modelo não inventa números: cada um vem de uma consulta às ferramentas e passa por uma conferência automática.
-- **Automação no n8n:** cada avaliação nova é classificada e registrada. Se for crítica, vira um alerta com rascunho de resposta, que só é enviado depois de aprovação humana.
-- **API** com [tela de teste](https://radar-de-avaliacoes.vercel.app).
-- **Acerto medido** contra avaliações que rotulei à mão: 88,3% em validação às cegas e 76,7% só nas reclamações (o número mais honesto, porque elogio é fácil de acertar).
+Também dá para perguntar em português a um agente que consulta os dados. Todo número da resposta sai de uma consulta às ferramentas e passa por uma conferência automática.
+
+Quando chega uma avaliação nova, uma automação no n8n classifica e registra. Se for crítica, ela gera um alerta com um rascunho de resposta, que só é enviado depois que uma pessoa aprova.
+
+Para medir o acerto, rotulei avaliações à mão e comparei: 88,3% em validação às cegas e 76,7% só nas reclamações. O segundo número é o mais honesto, porque elogio é fácil de acertar.
+
+O projeto também tem uma API, com uma [tela de teste](https://radar-de-avaliacoes.vercel.app).
 
 <p>
 <a href="https://radar-de-avaliacoes.streamlit.app"><img src="assets/botoes/abrir-app.svg" width="145" height="44" alt="Abrir o app do Radar" /></a>
@@ -40,15 +42,17 @@ Quem vende em marketplace recebe milhares de avaliações em texto livre, e a no
 
 <p align="center"><a href="https://github.com/ClausMoreira/IncluiLei-rag"><picture><source media="(max-width: 600px)" srcset="assets/projetos/incluilei-celular.svg" /><img src="assets/projetos/incluilei.svg" width="960" alt="IncluiLei, em desenvolvimento: qual é o meu direito, e em qual lei?" /></picture></a></p>
 
-As regras sobre BPC, passe livre, isenção de impostos e cotas estão espalhadas em várias normas federais, e elas mudam. O IncluiLei vai explicar os direitos da pessoa com deficiência e da pessoa com autismo em linguagem simples, citando a lei, o artigo e a data da última conferência.
+As regras sobre BPC, passe livre, isenção de impostos e cotas estão espalhadas em várias normas federais, e elas mudam. O IncluiLei vai explicar em linguagem simples os direitos da pessoa com deficiência e da pessoa com autismo, citando a lei, o artigo e a data da última conferência.
 
-**Em desenvolvimento:** a base de normas já está montada, mas o assistente ainda não responde perguntas.
+O projeto está em desenvolvimento: a base de normas já existe, mas o assistente ainda não responde perguntas.
 
-- **Coleta:** 31 normas federais reunidas de fontes oficiais, com registro de origem e aviso quando um texto muda.
-- **Organização:** cada norma é separada por artigo, sem os trechos revogados e com as decisões do STF sinalizadas. A revisão humana de cada texto está em andamento.
-- **Fichas por assunto:** 12 fichas, uma para cada dúvida comum. Cada regra vem com o trecho literal da lei, e todas já passaram por revisão humana.
-- **Modelo local:** perguntas sobre direitos podem trazer dados de saúde, então as respostas virão de um modelo local, e não de um serviço externo. Ativar a placa de vídeo integrada do meu notebook reduziu o tempo estimado por resposta de 158 para 43 segundos.
-- **Próximos passos:** busca, respostas com citação, avaliação com perguntas de teste e uma página web acessível.
+Reuni 31 normas federais de fontes oficiais. O programa registra de onde veio cada texto e avisa quando algum muda. Ele também separa tudo por artigo, tira o que foi revogado e sinaliza as decisões do STF. A revisão humana desses textos ainda está em andamento.
+
+Para as dúvidas mais comuns, montei 12 fichas, todas já revisadas por uma pessoa. Cada regra vem com o trecho literal da lei.
+
+Quem pergunta sobre direitos pode acabar contando algo da própria saúde. Por isso, as respostas vão ser geradas por um modelo local, sem passar por um serviço externo. No meu notebook, ativar a placa de vídeo integrada baixou o tempo estimado por resposta de 158 para 43 segundos.
+
+Faltam a busca, as respostas com citação, a avaliação com perguntas de teste e uma página web acessível.
 
 <p>
 <a href="https://github.com/ClausMoreira/IncluiLei-rag"><img src="assets/botoes/ver-codigo.svg" width="155" height="44" alt="Ver o código do IncluiLei" /></a>
@@ -85,18 +89,20 @@ Uso o pandas para limpar, cruzar e analisar dados, e o Streamlit para transforma
 <img src="assets/tecnologias/chatgpt.svg" width="156" height="60" alt="ChatGPT" />
 <img src="assets/tecnologias/gemini.svg" width="156" height="60" alt="Gemini" />
 <img src="assets/tecnologias/n8n.svg" width="156" height="60" alt="n8n" />
+<img src="assets/tecnologias/ollama.svg" width="156" height="60" alt="Ollama" />
 </p>
 
-Uso Claude e Gemini como apoio na prototipação, na implementação e na revisão, e também integro esses modelos às minhas aplicações. Com o n8n, automatizo tarefas repetitivas e conecto serviços, mantendo uma etapa de aprovação humana quando a decisão é sensível.
+Uso Claude e Gemini como apoio na prototipação, na implementação e na revisão, e também integro o Gemini às minhas aplicações. Com o Ollama, testo modelos que rodam no meu próprio computador. Com o n8n, automatizo tarefas repetitivas e conecto serviços, mantendo uma etapa de aprovação humana quando a decisão é sensível.
 
 ### Web e publicação
 
 <p>
 <img src="assets/tecnologias/v0.svg" width="156" height="60" alt="v0" />
 <img src="assets/tecnologias/vercel.svg" width="156" height="60" alt="Vercel" />
+<img src="assets/tecnologias/fastapi.svg" width="156" height="60" alt="FastAPI" />
 </p>
 
-Uso o v0 para tirar ideias de interface do papel rapidamente e a Vercel para colocar projetos web no ar.
+Uso o v0 para tirar ideias de interface do papel rapidamente, o FastAPI para criar APIs e a Vercel para colocar projetos web no ar.
 
 ### Ferramentas
 
@@ -104,9 +110,11 @@ Uso o v0 para tirar ideias de interface do papel rapidamente e a Vercel para col
 <img src="assets/tecnologias/vscode.svg" width="156" height="60" alt="VS Code" />
 <img src="assets/tecnologias/git.svg" width="156" height="60" alt="Git" />
 <img src="assets/tecnologias/github.svg" width="156" height="60" alt="GitHub" />
+<img src="assets/tecnologias/uv.svg" width="156" height="60" alt="uv" />
+<img src="assets/tecnologias/ruff.svg" width="156" height="60" alt="Ruff" />
 </p>
 
-Programo no VS Code e versiono tudo com Git e GitHub, onde ficam o código e a documentação dos meus projetos.
+Programo no VS Code e versiono tudo com Git e GitHub, onde ficam o código e a documentação dos meus projetos. O uv cuida das versões do Python e das bibliotecas, e o Ruff ajuda a manter o código padronizado.
 
 ## Fora da tela
 
